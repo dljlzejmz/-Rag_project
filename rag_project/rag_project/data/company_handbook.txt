@@ -1,0 +1,32 @@
+Employee Handbook - Acme Robotics Inc.
+
+Section 1: Vacation Policy
+Full-time employees accrue 18 days of paid vacation per year, accrued monthly
+at a rate of 1.5 days per month. Vacation requests must be submitted at least
+two weeks in advance through the HR portal. Unused vacation days may be
+carried over into the next year up to a maximum of 10 days; anything beyond
+that is forfeited at year end.
+
+Section 2: Remote Work Policy
+Employees may work remotely up to three days per week, subject to manager
+approval. Fully remote arrangements are evaluated on a case-by-case basis and
+require director-level sign-off. All remote employees must be reachable
+during core hours, which are 10 AM to 4 PM in the company's primary time
+zone.
+
+Section 3: Expense Reimbursement
+Business expenses under $75 can be submitted without a receipt. Expenses of
+$75 or more require an itemized receipt uploaded to the finance system
+within 30 days of the purchase. Reimbursements are processed on the 15th and
+last day of each month.
+
+Section 4: Parental Leave
+New parents are entitled to 16 weeks of paid parental leave, which can be
+taken continuously or split into two blocks within the first year after the
+child's birth or adoption. Leave must be requested through HR at least 30
+days in advance when possible.
+
+Section 5: Equipment Policy
+New employees receive a laptop and a one-time $300 home-office stipend for
+desks, chairs, or monitors. Equipment requests outside the standard package
+must be approved by the employee's manager and are capped at $500 per year.
